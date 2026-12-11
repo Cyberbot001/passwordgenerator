@@ -3,13 +3,6 @@
 
 A secure, client-side password generator built with vanilla HTML, CSS, and JavaScript. Generate strong, customizable passwords with real-time strength analysis and one-click copying.
 
-<div align="center">
-    <img src="./assets/padlock.png" width="300" height="300" alt="Padlock Icon">
-</div>
-
-## 🚀 Visit Website
-
-🌐 **Visit Password Generator**: [Click Here To Generate Password](https://alamimran613.github.io/password-generator/)
 
 ## ✨ Features
 
@@ -27,24 +20,16 @@ A secure, client-side password generator built with vanilla HTML, CSS, and JavaS
 - 🔢 **Numbers** (0-9)
 - 🔣 **Special Characters** (!@#$%^&\*(){}[]=<>/,.|~?)
 
-## 🚀 Quick Start
 
-1. 📥 **Download the files**:
-
-   ```
-   git clone https://github.com/alamimran613/password-generator.git
-   cd password-generator
-   ```
-
-2. 🌐 **Open in browser**:
+1. 🌐 **Open in browser**:
 
    ```
-   open index.html
+   open passwordgenerator.html
    ```
 
-   Or simply drag `index.html` into your browser
+   Or simply drag `passwordgenerator.html` into your browser
 
-3. 🎯 **Start generating**:
+2. 🎯 **Start generating**:
    - Select your preferred options
    - Click "Generate Password"
    - Click the password field to copy to clipboard
@@ -72,24 +57,6 @@ A secure, client-side password generator built with vanilla HTML, CSS, and JavaS
 - ✅ Firefox 45+
 - ✅ Safari 10+
 - ✅ Edge 13+
-
-## 🤝 Contributing
-
-We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🔒 Security
-
-For security concerns, please review our [Security Policy](SECURITY.md).
-
-## 📞 Support
-
-- 🐛 **Bug Reports**: [Open an issue](https://github.com/alamimran613/password-generator/issues)
-- 💡 **Feature Requests**: [Start a discussion](https://github.com/alamimran613/password-generator/discussions)
-- 📖 **Documentation**: Check our [Wiki](https://github.com/alamimran613/password-generator/wiki)
 
 ---
 
